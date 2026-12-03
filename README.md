@@ -90,6 +90,7 @@ Service connecting European energy-grid data with supply-chain routing decisions
 
 | Role | Organisation | Period |
 |---|---|---|
+| Sales and Service Assistant | Yugo | Sep 2026 - Present |
 | AI Governance Researcher | RAIMS® by Orcawise | Aug 2026 – Present |
 | Guest Relations | The House Hotel | Aug 2025 – Aug 2026 |
 | Product Owner & Business Systems Analyst | VeBuIn Pvt. Ltd. | Nov 2023 – Jul 2024 |
